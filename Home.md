@@ -28,4 +28,4 @@ agent 기반 SDLC 파이프라인을 검증하는 샘플 프로젝트 prototype1
 
 - Jira: KAN 프로젝트 (에픽 KAN-4)
 - Confluence: MFS › [2027] project › prototype1
-- Notion: 공부 › AI › SDLC AX › prototype1
+- Notion: 공부 › 27년도 공부 › AI › SDLC AX › prototype1
